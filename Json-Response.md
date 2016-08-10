@@ -12,7 +12,7 @@ $response = new JSONResponse();
 $accountInfo = ['first_name' => 'John', 'last_name' => 'Smith'];
 
 // Adding content to the response and return to the handler
-$response->addResponseContent($accountInfo , $key = 'account', $type = JSONResponse::CONTENT_JSON)
+$response->addResponseContent($accountInfo , $key = 'account', $type = JSONResponse::CONTENT_JSON);
 
 // The current output would be something like this:
 // {"headers":{},"content":{"account":{"type":"json","payload":{"first_name":"John","last_name":"Smith"}}}}
@@ -52,7 +52,7 @@ Example:
 $response = new JSONResponse();
 
 // Add an event payload
-$response->addEventContent($name = 'page.reload', $value = '', $key = '')
+$response->addEventContent($name = 'page.reload', $value = '', $key = '');
 
 // The new output would be something like this:
 // {"headers":{},"content":{"0":{"type":"event","payload":{"name":"page.reload"}}}
@@ -64,7 +64,7 @@ $(document).on('page.reload', function(ev) {
 
 
 // Add an event with a value
-$response->addEventContent($name = 'project.reload', $value = '1', $key = '')
+$response->addEventContent($name = 'project.reload', $value = '1', $key = '');
 
 // The new output would be something like this:
 // {"headers":{},"content":{"0":{"type":"event","payload":{"name":"project.reload","value":"1"}}}
